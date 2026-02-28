@@ -1,0 +1,27 @@
+{% load django_vite %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}My Django Vite App{% endblock %}</title>
+
+    {% vite_hmr_client %}
+
+    {% vite_asset 'js/main.js' %}
+
+    {% block extra_head %}{% endblock %}
+</head>
+<body>
+    <nav>
+        </nav>
+
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <footer>
+        </footer>
+</body>
+</html>
